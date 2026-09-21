@@ -1,0 +1,48 @@
+{
+  "name": "angled-flatbush",
+  "version": "0.0.1",
+  "description": "A static spatial index for rotated rectangles, backed by Flatbush in multiple coordinate frames",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "benchmark": "bun scripts/benchmark/benchmark01-am3552-board.ts",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "prepublishOnly": "bun run build"
+  },
+  "dependencies": {
+    "flatbush": "^4.6.2"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.14",
+    "@types/bun": "^1.4.2",
+    "typescript": "^7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tscircuit/angled-flatbush.git"
+  },
+  "keywords": [
+    "flatbush",
+    "spatial-index",
+    "rotated-rectangle",
+    "r-tree",
+    "collision-detection",
+    "pcb"
+  ]
+}

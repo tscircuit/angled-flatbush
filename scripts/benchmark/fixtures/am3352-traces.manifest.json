@@ -1,0 +1,9 @@
+{
+  "source": "https://tscircuit.com/seveibar/am3352-dev-board-4layer-dogbone",
+  "description": "PCB traces extracted from the locally built four-layer AM3352 board, package version 0.1.3. No components, supplier data, or source code are included.",
+  "sourceCircuitJsonSha256": "6d168b68e17590da59aa586af707b71d166f8478707ac0cb51adf16eebfeeb97",
+  "traceJsonSha256": "efeb7a87353fe35aca16294199c149fd292b165322ee77648cb79a4fcff4254b",
+  "traceCount": 1975,
+  "capturedAt": "2026-09-21",
+  "units": "mm"
+}

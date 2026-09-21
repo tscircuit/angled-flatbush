@@ -1,0 +1,689 @@
+{
+  "environment": {
+    "runtime": "Bun 1.3.2",
+    "cpu": "Apple M3 Pro",
+    "platform": "darwin",
+    "arch": "arm64",
+    "measuredAt": "2026-09-21T19:37:26.981Z",
+    "flatbush": "4.6.2"
+  },
+  "fixture": {
+    "sha256": "efeb7a87353fe35aca16294199c149fd292b165322ee77648cb79a4fcff4254b",
+    "traces": 1975,
+    "segments": 5914,
+    "segmentsPerLayer": {
+      "top": 2312,
+      "inner2": 1448,
+      "bottom": 2154
+    },
+    "skippedViaPairs": 842,
+    "layerTransitionPairs": 0
+  },
+  "configuration": {
+    "runs": 9,
+    "warmup": 3,
+    "clearanceMm": 0,
+    "angles": [
+      0,
+      45
+    ],
+    "nodeSize": 16
+  },
+  "preparationMs": 2.807707999999998,
+  "bruteForce": {
+    "elapsedMs": 192.54837500000002,
+    "candidateSegmentPairs": 5966062,
+    "segmentContacts": 1207,
+    "traceContacts": 1039,
+    "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254"
+  },
+  "summary": {
+    "flatbush": {
+      "medianBuildMs": 0.46187500000002046,
+      "medianSearchMs": 3.815667000000019,
+      "medianGeometryMs": 0.2894590000000221,
+      "medianTotalMs": 4.577626000000009,
+      "minTotalMs": 4.345708000000002,
+      "maxTotalMs": 5.059623999999985,
+      "candidateSegmentPairs": 3217,
+      "broadPhaseFalsePositives": 2010,
+      "exactSegmentContacts": 1207,
+      "exactTraceContacts": 1039,
+      "falseNegatives": 0,
+      "falsePositivesAfterGeometry": 0,
+      "precisionBeforeGeometry": 0.3751942803854523,
+      "indexBytes": 214666,
+      "projectionBoundsBytes": 0,
+      "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+      "projections": []
+    },
+    "angled-flatbush": {
+      "medianBuildMs": 1.67837499999996,
+      "medianSearchMs": 8.489584000000036,
+      "medianGeometryMs": 0.1254170000000272,
+      "medianTotalMs": 10.223915999999974,
+      "minTotalMs": 9.673791999999992,
+      "maxTotalMs": 10.885667000000012,
+      "candidateSegmentPairs": 1281,
+      "broadPhaseFalsePositives": 74,
+      "exactSegmentContacts": 1207,
+      "exactTraceContacts": 1039,
+      "falseNegatives": 0,
+      "falsePositivesAfterGeometry": 0,
+      "precisionBeforeGeometry": 0.942232630757221,
+      "indexBytes": 214826,
+      "projectionBoundsBytes": 378496,
+      "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+      "projections": [
+        {
+          "layer": "top",
+          "angle": 0,
+          "numItems": 1278
+        },
+        {
+          "layer": "top",
+          "angle": 45,
+          "numItems": 1034
+        },
+        {
+          "layer": "inner2",
+          "angle": 0,
+          "numItems": 735
+        },
+        {
+          "layer": "inner2",
+          "angle": 45,
+          "numItems": 713
+        },
+        {
+          "layer": "bottom",
+          "angle": 0,
+          "numItems": 1175
+        },
+        {
+          "layer": "bottom",
+          "angle": 45,
+          "numItems": 979
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "totalSpeedup": 0.447737051047761,
+    "geometrySpeedup": 2.3079726033947496,
+    "candidateReductionPercent": 60.180292197699714
+  },
+  "samples": {
+    "flatbush": [
+      {
+        "buildMs": 0.47825000000000273,
+        "searchMs": 3.692791999999997,
+        "geometryMs": 0.29641700000001947,
+        "totalMs": 4.467459000000019,
+        "candidates": 3217,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 2010,
+        "indexBytes": 214666,
+        "projectionBoundsBytes": 0,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": []
+      },
+      {
+        "buildMs": 0.4344169999999963,
+        "searchMs": 3.6281659999999647,
+        "geometryMs": 0.2894590000000221,
+        "totalMs": 4.352041999999983,
+        "candidates": 3217,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 2010,
+        "indexBytes": 214666,
+        "projectionBoundsBytes": 0,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": []
+      },
+      {
+        "buildMs": 0.4217500000000314,
+        "searchMs": 3.63816700000001,
+        "geometryMs": 0.2857909999999606,
+        "totalMs": 4.345708000000002,
+        "candidates": 3217,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 2010,
+        "indexBytes": 214666,
+        "projectionBoundsBytes": 0,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": []
+      },
+      {
+        "buildMs": 0.46504199999998264,
+        "searchMs": 3.815667000000019,
+        "geometryMs": 0.29691700000000765,
+        "totalMs": 4.577626000000009,
+        "candidates": 3217,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 2010,
+        "indexBytes": 214666,
+        "projectionBoundsBytes": 0,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": []
+      },
+      {
+        "buildMs": 0.4447499999999991,
+        "searchMs": 3.7676250000000095,
+        "geometryMs": 0.29458300000004556,
+        "totalMs": 4.506958000000054,
+        "candidates": 3217,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 2010,
+        "indexBytes": 214666,
+        "projectionBoundsBytes": 0,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": []
+      },
+      {
+        "buildMs": 0.46187500000002046,
+        "searchMs": 4.308290999999997,
+        "geometryMs": 0.2894579999999678,
+        "totalMs": 5.059623999999985,
+        "candidates": 3217,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 2010,
+        "indexBytes": 214666,
+        "projectionBoundsBytes": 0,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": []
+      },
+      {
+        "buildMs": 0.43874999999997044,
+        "searchMs": 4.223625000000027,
+        "geometryMs": 0.2927920000000199,
+        "totalMs": 4.955167000000017,
+        "candidates": 3217,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 2010,
+        "indexBytes": 214666,
+        "projectionBoundsBytes": 0,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": []
+      },
+      {
+        "buildMs": 0.4831249999999727,
+        "searchMs": 4.096625000000017,
+        "geometryMs": 0.24937499999998636,
+        "totalMs": 4.829124999999976,
+        "candidates": 3217,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 2010,
+        "indexBytes": 214666,
+        "projectionBoundsBytes": 0,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": []
+      },
+      {
+        "buildMs": 0.4646250000000123,
+        "searchMs": 4.046250000000043,
+        "geometryMs": 0.25366699999995035,
+        "totalMs": 4.764542000000006,
+        "candidates": 3217,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 2010,
+        "indexBytes": 214666,
+        "projectionBoundsBytes": 0,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": []
+      }
+    ],
+    "angled-flatbush": [
+      {
+        "buildMs": 1.0965000000000487,
+        "searchMs": 8.489584000000036,
+        "geometryMs": 0.13662500000003774,
+        "totalMs": 9.722709000000123,
+        "candidates": 1281,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 74,
+        "indexBytes": 214826,
+        "projectionBoundsBytes": 378496,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": [
+          {
+            "layer": "top",
+            "angle": 0,
+            "numItems": 1278
+          },
+          {
+            "layer": "top",
+            "angle": 45,
+            "numItems": 1034
+          },
+          {
+            "layer": "inner2",
+            "angle": 0,
+            "numItems": 735
+          },
+          {
+            "layer": "inner2",
+            "angle": 45,
+            "numItems": 713
+          },
+          {
+            "layer": "bottom",
+            "angle": 0,
+            "numItems": 1175
+          },
+          {
+            "layer": "bottom",
+            "angle": 45,
+            "numItems": 979
+          }
+        ]
+      },
+      {
+        "buildMs": 1.0734999999999673,
+        "searchMs": 8.474874999999997,
+        "geometryMs": 0.1254170000000272,
+        "totalMs": 9.673791999999992,
+        "candidates": 1281,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 74,
+        "indexBytes": 214826,
+        "projectionBoundsBytes": 378496,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": [
+          {
+            "layer": "top",
+            "angle": 0,
+            "numItems": 1278
+          },
+          {
+            "layer": "top",
+            "angle": 45,
+            "numItems": 1034
+          },
+          {
+            "layer": "inner2",
+            "angle": 0,
+            "numItems": 735
+          },
+          {
+            "layer": "inner2",
+            "angle": 45,
+            "numItems": 713
+          },
+          {
+            "layer": "bottom",
+            "angle": 0,
+            "numItems": 1175
+          },
+          {
+            "layer": "bottom",
+            "angle": 45,
+            "numItems": 979
+          }
+        ]
+      },
+      {
+        "buildMs": 1.8862909999999715,
+        "searchMs": 8.212125000000015,
+        "geometryMs": 0.12549999999998818,
+        "totalMs": 10.223915999999974,
+        "candidates": 1281,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 74,
+        "indexBytes": 214826,
+        "projectionBoundsBytes": 378496,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": [
+          {
+            "layer": "top",
+            "angle": 0,
+            "numItems": 1278
+          },
+          {
+            "layer": "top",
+            "angle": 45,
+            "numItems": 1034
+          },
+          {
+            "layer": "inner2",
+            "angle": 0,
+            "numItems": 735
+          },
+          {
+            "layer": "inner2",
+            "angle": 45,
+            "numItems": 713
+          },
+          {
+            "layer": "bottom",
+            "angle": 0,
+            "numItems": 1175
+          },
+          {
+            "layer": "bottom",
+            "angle": 45,
+            "numItems": 979
+          }
+        ]
+      },
+      {
+        "buildMs": 2.080750000000023,
+        "searchMs": 8.662832999999978,
+        "geometryMs": 0.1420840000000112,
+        "totalMs": 10.885667000000012,
+        "candidates": 1281,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 74,
+        "indexBytes": 214826,
+        "projectionBoundsBytes": 378496,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": [
+          {
+            "layer": "top",
+            "angle": 0,
+            "numItems": 1278
+          },
+          {
+            "layer": "top",
+            "angle": 45,
+            "numItems": 1034
+          },
+          {
+            "layer": "inner2",
+            "angle": 0,
+            "numItems": 735
+          },
+          {
+            "layer": "inner2",
+            "angle": 45,
+            "numItems": 713
+          },
+          {
+            "layer": "bottom",
+            "angle": 0,
+            "numItems": 1175
+          },
+          {
+            "layer": "bottom",
+            "angle": 45,
+            "numItems": 979
+          }
+        ]
+      },
+      {
+        "buildMs": 1.7482499999999845,
+        "searchMs": 8.732083999999986,
+        "geometryMs": 0.12845800000002328,
+        "totalMs": 10.608791999999994,
+        "candidates": 1281,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 74,
+        "indexBytes": 214826,
+        "projectionBoundsBytes": 378496,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": [
+          {
+            "layer": "top",
+            "angle": 0,
+            "numItems": 1278
+          },
+          {
+            "layer": "top",
+            "angle": 45,
+            "numItems": 1034
+          },
+          {
+            "layer": "inner2",
+            "angle": 0,
+            "numItems": 735
+          },
+          {
+            "layer": "inner2",
+            "angle": 45,
+            "numItems": 713
+          },
+          {
+            "layer": "bottom",
+            "angle": 0,
+            "numItems": 1175
+          },
+          {
+            "layer": "bottom",
+            "angle": 45,
+            "numItems": 979
+          }
+        ]
+      },
+      {
+        "buildMs": 1.67837499999996,
+        "searchMs": 8.300666000000035,
+        "geometryMs": 0.12374999999997272,
+        "totalMs": 10.102790999999968,
+        "candidates": 1281,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 74,
+        "indexBytes": 214826,
+        "projectionBoundsBytes": 378496,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": [
+          {
+            "layer": "top",
+            "angle": 0,
+            "numItems": 1278
+          },
+          {
+            "layer": "top",
+            "angle": 45,
+            "numItems": 1034
+          },
+          {
+            "layer": "inner2",
+            "angle": 0,
+            "numItems": 735
+          },
+          {
+            "layer": "inner2",
+            "angle": 45,
+            "numItems": 713
+          },
+          {
+            "layer": "bottom",
+            "angle": 0,
+            "numItems": 1175
+          },
+          {
+            "layer": "bottom",
+            "angle": 45,
+            "numItems": 979
+          }
+        ]
+      },
+      {
+        "buildMs": 1.6259580000000255,
+        "searchMs": 8.182041000000027,
+        "geometryMs": 0.11016700000004676,
+        "totalMs": 9.918166000000099,
+        "candidates": 1281,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 74,
+        "indexBytes": 214826,
+        "projectionBoundsBytes": 378496,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": [
+          {
+            "layer": "top",
+            "angle": 0,
+            "numItems": 1278
+          },
+          {
+            "layer": "top",
+            "angle": 45,
+            "numItems": 1034
+          },
+          {
+            "layer": "inner2",
+            "angle": 0,
+            "numItems": 735
+          },
+          {
+            "layer": "inner2",
+            "angle": 45,
+            "numItems": 713
+          },
+          {
+            "layer": "bottom",
+            "angle": 0,
+            "numItems": 1175
+          },
+          {
+            "layer": "bottom",
+            "angle": 45,
+            "numItems": 979
+          }
+        ]
+      },
+      {
+        "buildMs": 1.663833000000011,
+        "searchMs": 8.673583000000008,
+        "geometryMs": 0.10854199999999992,
+        "totalMs": 10.445958000000019,
+        "candidates": 1281,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 74,
+        "indexBytes": 214826,
+        "projectionBoundsBytes": 378496,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": [
+          {
+            "layer": "top",
+            "angle": 0,
+            "numItems": 1278
+          },
+          {
+            "layer": "top",
+            "angle": 45,
+            "numItems": 1034
+          },
+          {
+            "layer": "inner2",
+            "angle": 0,
+            "numItems": 735
+          },
+          {
+            "layer": "inner2",
+            "angle": 45,
+            "numItems": 713
+          },
+          {
+            "layer": "bottom",
+            "angle": 0,
+            "numItems": 1175
+          },
+          {
+            "layer": "bottom",
+            "angle": 45,
+            "numItems": 979
+          }
+        ]
+      },
+      {
+        "buildMs": 1.9477909999999952,
+        "searchMs": 8.570750000000032,
+        "geometryMs": 0.11120800000003328,
+        "totalMs": 10.62974900000006,
+        "candidates": 1281,
+        "contacts": 1207,
+        "traceContacts": 1039,
+        "falseNegatives": 0,
+        "falsePositivesAfterGeometry": 0,
+        "broadPhaseFalsePositives": 74,
+        "indexBytes": 214826,
+        "projectionBoundsBytes": 378496,
+        "resultSha256": "5975acc01ab3734ce05344e9ebff55a6e72e3b9bc7396e0459f9f7e5723ea254",
+        "projections": [
+          {
+            "layer": "top",
+            "angle": 0,
+            "numItems": 1278
+          },
+          {
+            "layer": "top",
+            "angle": 45,
+            "numItems": 1034
+          },
+          {
+            "layer": "inner2",
+            "angle": 0,
+            "numItems": 735
+          },
+          {
+            "layer": "inner2",
+            "angle": 45,
+            "numItems": 713
+          },
+          {
+            "layer": "bottom",
+            "angle": 0,
+            "numItems": 1175
+          },
+          {
+            "layer": "bottom",
+            "angle": 45,
+            "numItems": 979
+          }
+        ]
+      }
+    ]
+  }
+}
